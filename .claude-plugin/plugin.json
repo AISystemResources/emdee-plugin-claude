@@ -1,8 +1,8 @@
 {
   "name": "emdee",
   "displayName": "Emdee — Markdown knowledge graph for humans and agents",
-  "description": "A markdown knowledge graph shared by humans and their AI agents. Bundles the emdee.tech MCP server + 5 skills that teach vault conventions and workflows. The emdee CLI ships separately via npm.",
-  "version": "1.0.0",
+  "description": "A markdown knowledge graph shared by humans and their AI agents. Bundles the emdee.tech MCP server + skills that teach vault conventions, agent-loop inbox-check, and workflows. The emdee CLI ships separately via npm.",
+  "version": "1.1.0",
   "author": {
     "name": "AI System Resources",
     "url": "https://emdee.tech"
